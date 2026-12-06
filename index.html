@@ -249,7 +249,13 @@
   
 <script>
   let hindi = false;
+function toggleMenu() {
+  document.getElementById("main-nav").classList.toggle("open");
+}
 
+function closeMenu() {
+  document.getElementById("main-nav").classList.remove("open");
+}
   function toggleMenu() {
     const nav = document.getElementById("main-nav");
     nav.classList.toggle("open");
