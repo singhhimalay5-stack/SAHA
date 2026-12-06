@@ -246,16 +246,31 @@
     <p data-en="An evolving public philosophy and initiative. Not yet a registered organisation." data-hi="एक विकसित होता सार्वजनिक दर्शन और पहल। अभी पंजीकृत संस्था नहीं है।">An evolving public philosophy and initiative. Not yet a registered organisation.</p>
   </footer>
 
-  <script>
-    let hindi = false;
-    function toggleLanguage() {
-      hindi = !hindi;
-      document.documentElement.lang = hindi ? "hi" : "en";
-      document.querySelectorAll("[data-en]").forEach(el => {
-        el.innerHTML = hindi ? el.dataset.hi : el.dataset.en;
-      });
-      document.getElementById("language").textContent = hindi ? "English" : "हिन्दी";
-    }
-  </script>
+  
+<script>
+  let hindi = false;
+
+  function toggleMenu() {
+    const nav = document.getElementById("main-nav");
+    nav.classList.toggle("open");
+  }
+
+  function closeMenu() {
+    document.getElementById("main-nav").classList.remove("open");
+  }
+
+  function toggleLanguage() {
+    hindi = !hindi;
+    document.documentElement.lang = hindi ? "hi" : "en";
+
+    document.querySelectorAll("[data-en]").forEach(el => {
+      el.innerHTML = hindi ? el.dataset.hi : el.dataset.en;
+    });
+
+    document.getElementById("language").textContent =
+      hindi ? "English" : "हिन्दी";
+  }
+</script>
+
 </body>
 </html>
