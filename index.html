@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f8f5">
+  <title>SAHA | One Humanity. One Shared Responsibility.</title>
+  <meta name="description" content="SAHA is a universal philosophy built on humanity, dignity, responsibility and voluntary action.">
+  <style>
+    :root {
+      --bg: #f8f8f5;
+      --ink: #202820;
+      --muted: #69736b;
+      --green: #356b50;
+      --line: #e3e7df;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid var(--line);
+    }
+    .logo {
+      color: var(--green);
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 5px;
+    }
+    nav { display: flex; gap: 24px; align-items: center; }
+    nav a, a { color: inherit; text-decoration: none; }
+    nav a { font-size: 14px; }
+    nav a:hover, a:hover { color: var(--green); }
+    button {
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--ink);
+      border-radius: 7px;
+      padding: 9px 14px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .hero {
+      max-width: 1050px;
+      margin: auto;
+      padding: 115px 24px 105px;
+      text-align: center;
+    }
+    .eyebrow {
+      color: var(--green);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.12;
+      letter-spacing: -3px;
+      margin: 22px 0;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 19px;
+      max-width: 650px;
+      margin: 0 auto 30px;
+    }
+    .primary {
+      display: inline-block;
+      background: var(--green);
+      color: white;
+      padding: 13px 24px;
+      border-radius: 6px;
+      margin: 8px;
+    }
+    section {
+      padding: 75px 8%;
+      border-top: 1px solid var(--line);
+    }
+    .content { max-width: 850px; margin: auto; }
+    h2 { font-size: 32px; margin: 0 0 20px; }
+    .lead { color: var(--muted); font-size: 18px; }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 30px;
+    }
+    .principle {
+      border: 1px solid var(--line);
+      padding: 20px;
+      border-radius: 8px;
+      background: white;
+    }
+    .principle strong { color: var(--green); }
+    .notice {
+      background: #eef2ec;
+      padding: 22px;
+      border-radius: 8px;
+      margin-top: 25px;
+      color: #47564a;
+    }
+    footer {
+      padding: 35px 8%;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media(max-width: 650px) {
+      header { padding: 17px 5%; }
+      nav { gap: 12px; }
+      nav a { display: none; }
+      .hero { padding: 85px 20px; }
+      section { padding: 58px 7%; }
+      .principles { grid-template-columns: 1fr; }
+      h1 { letter-spacing: -2px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SAHA</div>
+    <nav>
+      <a href="#philosophy" data-en="Philosophy" data-hi="दर्शन">Philosophy</a>
+      <a href="#principles" data-en="Principles" data-hi="सिद्धांत">Principles</a>
+      <a href="#charter" data-en="Charter" data-hi="घोषणापत्र">Charter</a>
+      <button onclick="toggleLanguage()" id="language">हिन्दी</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow" data-en="A universal human philosophy" data-hi="एक सार्वभौमिक मानवीय दर्शन">A universal human philosophy</div>
+      <h1 data-en="One Humanity.<br>One Shared Responsibility." data-hi="एक मानवता।<br>एक साझा ज़िम्मेदारी।">One Humanity.<br>One Shared Responsibility.</h1>
+      <p data-en="A world where humanity comes before identity, dignity belongs to everyone, and responsibility is shared by all." data-hi="एक ऐसी दुनिया जहाँ पहचान से पहले मानवता हो, हर व्यक्ति को सम्मान मिले और ज़िम्मेदारी हम सबकी हो।">A world where humanity comes before identity, dignity belongs to everyone, and responsibility is shared by all.</p>
+      <a class="primary" href="#philosophy" data-en="Discover SAHA" data-hi="SAHA को जानें">Discover SAHA</a>
+    </div>
+
+    <section id="philosophy">
+      <div class="content">
+        <h2 data-en="What is SAHA?" data-hi="SAHA क्या है?">What is SAHA?</h2>
+        <p class="lead" data-en="SAHA is a universal philosophy and voluntary humanitarian initiative. It exists to encourage people to think independently, act responsibly and help one another without discrimination." data-hi="SAHA एक सार्वभौमिक दर्शन और स्वैच्छिक मानवीय पहल है। इसका उद्देश्य लोगों को स्वतंत्र रूप से सोचने, ज़िम्मेदारी से कार्य करने और बिना भेदभाव एक-दूसरे की सहायता करने के लिए प्रेरित करना है।">SAHA is a universal philosophy and voluntary humanitarian initiative. It exists to encourage people to think independently, act responsibly and help one another without discrimination.</p>
+      </div>
+    </section>
+
+    <section id="principles">
+      <div class="content">
+        <h2 data-en="Our principles" data-hi="हमारे सिद्धांत">Our principles</h2>
+        <p class="lead" data-en="The values at the heart of SAHA." data-hi="SAHA के मूल में बसे मूल्य।">The values at the heart of SAHA.</p>
+        <div class="principles">
+          <div class="principle"><strong data-en="01 · Humanity before identity" data-hi="01 · पहचान से पहले मानवता">01 · Humanity before identity</strong></div>
+          <div class="principle"><strong data-en="02 · Equality and dignity" data-hi="02 · समानता और सम्मान">02 · Equality and dignity</strong></div>
+          <div class="principle"><strong data-en="03 · Voluntary participation" data-hi="03 · स्वैच्छिक भागीदारी">03 · Voluntary participation</strong></div>
+          <div class="principle"><strong data-en="04 · Independent thinking" data-hi="04 · स्वतंत्र विचार">04 · Independent thinking</strong></div>
+          <div class="principle"><strong data-en="05 · Shared responsibility" data-hi="05 · साझा ज़िम्मेदारी">05 · Shared responsibility</strong></div>
+          <div class="principle"><strong data-en="06 · No personal ownership" data-hi="06 · कोई व्यक्तिगत स्वामित्व नहीं">06 · No personal ownership</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="charter">
+      <div class="content">
+        <h2 data-en="The founding charter" data-hi="मूल घोषणापत्र">The founding charter</h2>
+        <p class="lead" data-en="The founding charter sets out the philosophy, protected principles, responsibilities and intended direction of SAHA." data-hi="मूल घोषणापत्र SAHA के दर्शन, संरक्षित सिद्धांतों, ज़िम्मेदारियों और दिशा को निर्धारित करता है।">The founding charter sets out the philosophy, protected principles, responsibilities and intended direction of SAHA.</p>
+        <div class="notice" data-en="The body may change. The soul must remain." data-hi="शरीर बदल सकता है। आत्मा अपरिवर्तित रहनी चाहिए।">The body may change. The soul must remain.</div>
+      </div>
+    </section>
+
+    <section id="involved">
+      <div class="content">
+        <h2 data-en="A shared responsibility" data-hi="एक साझा ज़िम्मेदारी">A shared responsibility</h2>
+        <p class="lead" data-en="SAHA belongs to everyone, and therefore belongs to no one. Participation is voluntary. No one is required to join, donate or contribute." data-hi="SAHA सबका है, इसलिए किसी एक का नहीं। इसमें भागीदारी स्वैच्छिक है। किसी पर जुड़ने, दान देने या योगदान करने का दबाव नहीं है।">SAHA belongs to everyone, and therefore belongs to no one. Participation is voluntary. No one is required to join, donate or contribute.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>SAHA · One Humanity. One Shared Responsibility.</div>
+    <div>© 2026 SAHA</div>
+    <p data-en="An evolving public philosophy and initiative. Not yet a registered organisation." data-hi="एक विकसित होता सार्वजनिक दर्शन और पहल। अभी पंजीकृत संस्था नहीं है।">An evolving public philosophy and initiative. Not yet a registered organisation.</p>
+  </footer>
+
+  <script>
+    let hindi = false;
+    function toggleLanguage() {
+      hindi = !hindi;
+      document.documentElement.lang = hindi ? "hi" : "en";
+      document.querySelectorAll("[data-en]").forEach(el => {
+        el.innerHTML = hindi ? el.dataset.hi : el.dataset.en;
+      });
+      document.getElementById("language").textContent = hindi ? "English" : "हिन्दी";
+    }
+  </script>
+</body>
+</html>
