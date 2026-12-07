@@ -466,6 +466,17 @@ details.principle[open] p {
     document.getElementById("language").textContent =
       hindi ? "English" : "हिन्दी";
   }
+document.querySelectorAll("details.principle").forEach(item => {
+  item.addEventListener("toggle", () => {
+    if (item.open) {
+      document.querySelectorAll("details.principle").forEach(other => {
+        if (other !== item) {
+          other.open = false;
+        }
+      });
+    }
+  });
+});
 </script>
 
 </body>
