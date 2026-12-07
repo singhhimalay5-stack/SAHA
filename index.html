@@ -333,27 +333,33 @@
   
 <script>
   let hindi = false;
-function toggleMenu() {
-  document.getElementById("main-nav").classList.toggle("open");
-}
 
-function closeMenu() {
-  document.getElementById("main-nav").classList.remove("open");
-}
   function toggleMenu() {
     const nav = document.getElementById("main-nav");
-    nav.classList.toggle("open");
+    const isOpen = nav.classList.toggle("open");
+    const button = document.querySelector(".menu-toggle");
+
+    button.setAttribute("aria-expanded", String(isOpen));
+    button.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
   }
 
   function closeMenu() {
-    document.getElementById("main-nav").classList.remove("open");
+    const nav = document.getElementById("main-nav");
+    nav.classList.remove("open");
+
+    const button = document.querySelector(".menu-toggle");
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-label", "Open navigation");
   }
 
   function toggleLanguage() {
     hindi = !hindi;
     document.documentElement.lang = hindi ? "hi" : "en";
 
-    document.querySelectorAll("[data-en]").forEach(el => {
+    document.querySelectorAll("[data-en][data-hi]").forEach(el => {
       el.innerHTML = hindi ? el.dataset.hi : el.dataset.en;
     });
 
