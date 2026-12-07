@@ -103,6 +103,40 @@
       background: white;
     }
     .principle strong { color: var(--green); }
+.principle summary {
+  cursor: pointer;
+  list-style: none;
+  color: var(--green);
+  font-weight: 700;
+  position: relative;
+  padding-right: 30px;
+}
+
+.principle summary::-webkit-details-marker {
+  display: none;
+}
+
+.principle summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.principle[open] summary::after {
+  content: "−";
+}
+
+.principle p {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
     .notice {
       background: #eef2ec;
       padding: 22px;
@@ -228,12 +262,38 @@
         <h2 data-en="Our principles" data-hi="हमारे सिद्धांत">Our principles</h2>
         <p class="lead" data-en="The values at the heart of SAHA." data-hi="SAHA के मूल में बसे मूल्य।">The values at the heart of SAHA.</p>
         <div class="principles">
-          <div class="principle"><strong data-en="01 · Humanity before identity" data-hi="01 · पहचान से पहले मानवता">01 · Humanity before identity</strong></div>
-          <div class="principle"><strong data-en="02 · Equality and dignity" data-hi="02 · समानता और सम्मान">02 · Equality and dignity</strong></div>
-          <div class="principle"><strong data-en="03 · Voluntary participation" data-hi="03 · स्वैच्छिक भागीदारी">03 · Voluntary participation</strong></div>
-          <div class="principle"><strong data-en="04 · Independent thinking" data-hi="04 · स्वतंत्र विचार">04 · Independent thinking</strong></div>
-          <div class="principle"><strong data-en="05 · Shared responsibility" data-hi="05 · साझा ज़िम्मेदारी">05 · Shared responsibility</strong></div>
-          <div class="principle"><strong data-en="06 · No personal ownership" data-hi="06 · कोई व्यक्तिगत स्वामित्व नहीं">06 · No personal ownership</strong></div>
+
+  <details class="principle">
+    <summary data-en="01 · Humanity before identity" data-hi="01 · पहचान से पहले मानवता">01 · Humanity before identity</summary>
+    <p data-en="Every human being deserves dignity and respect. We see the person before their nationality, religion, caste, gender or background." data-hi="हर इंसान सम्मान और गरिमा का हकदार है। हम राष्ट्रीयता, धर्म, जाति, लिंग या पृष्ठभूमि से पहले इंसान को देखते हैं।">Every human being deserves dignity and respect. We see the person before their nationality, religion, caste, gender or background.</p>
+  </details>
+
+  <details class="principle">
+    <summary data-en="02 · Equality and dignity" data-hi="02 · समानता और सम्मान">02 · Equality and dignity</summary>
+    <p data-en="No person is worth more or less than another. Everyone deserves equal respect, opportunity and fair treatment." data-hi="कोई भी व्यक्ति दूसरे से अधिक या कम मूल्यवान नहीं है। सभी समान सम्मान, अवसर और निष्पक्ष व्यवहार के हकदार हैं।">No person is worth more or less than another. Everyone deserves equal respect, opportunity and fair treatment.</p>
+  </details>
+
+  <details class="principle">
+    <summary data-en="03 · Voluntary participation" data-hi="03 · स्वैच्छिक भागीदारी">03 · Voluntary participation</summary>
+    <p data-en="Joining SAHA or contributing to it is always a personal choice. No one should face pressure, force or obligation." data-hi="SAHA से जुड़ना या इसमें योगदान देना हमेशा व्यक्तिगत चुनाव है। किसी पर दबाव या बाध्यता नहीं होनी चाहिए।">Joining SAHA or contributing to it is always a personal choice. No one should face pressure, force or obligation.</p>
+  </details>
+
+  <details class="principle">
+    <summary data-en="04 · Independent thinking" data-hi="04 · स्वतंत्र विचार">04 · Independent thinking</summary>
+    <p data-en="Think freely, ask questions and make decisions with conscience. No individual or group should demand blind obedience." data-hi="स्वतंत्र रूप से सोचें, प्रश्न पूछें और अपनी अंतरात्मा से निर्णय लें। किसी व्यक्ति या समूह को अंधी आज्ञाकारिता की मांग नहीं करनी चाहिए।">Think freely, ask questions and make decisions with conscience. No individual or group should demand blind obedience.</p>
+  </details>
+
+  <details class="principle">
+    <summary data-en="05 · Shared responsibility" data-hi="05 · साझा ज़िम्मेदारी">05 · Shared responsibility</summary>
+    <p data-en="A better society is everyone's responsibility. Each person can contribute through honest actions, care and accountability." data-hi="बेहतर समाज बनाना सभी की साझा ज़िम्मेदारी है। हर व्यक्ति ईमानदार कार्यों, देखभाल और जवाबदेही से योगदान दे सकता है।">A better society is everyone's responsibility. Each person can contribute through honest actions, care and accountability.</p>
+  </details>
+
+  <details class="principle">
+    <summary data-en="06 · No personal ownership" data-hi="06 · कोई व्यक्तिगत स्वामित्व नहीं">06 · No personal ownership</summary>
+    <p data-en="SAHA must never become someone's personal property or a platform for personality worship. Its values belong to humanity." data-hi="SAHA कभी किसी की निजी संपत्ति या व्यक्तिपूजा का मंच नहीं बनना चाहिए। इसके मूल्य पूरी मानवता के हैं।">SAHA must never become someone's personal property or a platform for personality worship. Its values belong to humanity.</p>
+  </details>
+
+</div>
         </div>
       </div>
     </section>
